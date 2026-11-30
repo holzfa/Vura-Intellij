@@ -1,7 +1,7 @@
 <div align="center">
 <img src="src/main/resources/META-INF/pluginIcon.svg" alt="icons logo" width="128" height="128">
 
-# icons
+# Vura Intellij Support
 
 **A statically typed, natively compiled language with Kotlin-style syntax and native speed.**
 No virtual machine. No garbage collector. What you write is what runs.
